@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.0.3
+
+- Added migration-safe standard Desk Workspace file.
+- Fixed Email Flow Workspace being removed during bench migrate as an orphan Workspace.
+- Preserved existing Email Flow Settings, Rules and Logs.
+
 ## v1.0.2
 
 - Added Desk workspace fixture.

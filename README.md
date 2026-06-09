@@ -2,7 +2,7 @@
 
 **Frappe Email Flow** is a provider-neutral email queue rules, delays and delivery-flow control app for Frappe Framework.
 
-Current release: **v1.0.2**
+Current release: **v1.0.3**
 
 Developed and maintained by [Yablonsky.io](https://yablonsky.io/).
 
