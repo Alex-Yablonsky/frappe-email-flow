@@ -1,0 +1,163 @@
+{
+  "actions": [],
+  "allow_rename": 0,
+  "creation": "2026-06-08 00:00:00.000000",
+  "doctype": "DocType",
+  "editable_grid": 1,
+  "engine": "InnoDB",
+  "field_order": [
+    "general_section",
+    "enabled",
+    "dry_run",
+    "log_matches",
+    "log_unmatched",
+    "fail_open",
+    "default_timezone",
+    "safety_section",
+    "never_delay_critical_emails",
+    "max_delay_seconds",
+    "default_random_min_seconds",
+    "default_random_max_seconds",
+    "do_not_override_existing_send_after",
+    "critical_patterns_section",
+    "critical_subject_patterns",
+    "critical_recipient_patterns",
+    "developer_section",
+    "debug_mode",
+    "last_rule_cache_clear"
+  ],
+  "fields": [
+    {
+      "fieldname": "general_section",
+      "fieldtype": "Section Break",
+      "label": "General"
+    },
+    {
+      "fieldname": "enabled",
+      "fieldtype": "Check",
+      "label": "Enabled",
+      "default": "0"
+    },
+    {
+      "fieldname": "dry_run",
+      "fieldtype": "Check",
+      "label": "Dry Run",
+      "default": "0",
+      "description": "Log rule matches but do not modify Email Queue."
+    },
+    {
+      "fieldname": "log_matches",
+      "fieldtype": "Check",
+      "label": "Log Matches",
+      "default": "1"
+    },
+    {
+      "fieldname": "log_unmatched",
+      "fieldtype": "Check",
+      "label": "Log Unmatched",
+      "default": "0"
+    },
+    {
+      "fieldname": "fail_open",
+      "fieldtype": "Check",
+      "label": "Fail Open",
+      "default": "1",
+      "description": "If rule engine fails, allow email to continue normally."
+    },
+    {
+      "fieldname": "default_timezone",
+      "fieldtype": "Data",
+      "label": "Default Timezone"
+    },
+    {
+      "fieldname": "safety_section",
+      "fieldtype": "Section Break",
+      "label": "Safety"
+    },
+    {
+      "fieldname": "never_delay_critical_emails",
+      "fieldtype": "Check",
+      "label": "Never Delay Critical Emails",
+      "default": "1"
+    },
+    {
+      "fieldname": "max_delay_seconds",
+      "fieldtype": "Int",
+      "label": "Max Delay Seconds",
+      "default": "3600"
+    },
+    {
+      "fieldname": "default_random_min_seconds",
+      "fieldtype": "Int",
+      "label": "Default Random Min Seconds",
+      "default": "0"
+    },
+    {
+      "fieldname": "default_random_max_seconds",
+      "fieldtype": "Int",
+      "label": "Default Random Max Seconds",
+      "default": "0"
+    },
+    {
+      "fieldname": "do_not_override_existing_send_after",
+      "fieldtype": "Check",
+      "label": "Do Not Override Existing Send After",
+      "default": "1"
+    },
+    {
+      "fieldname": "critical_patterns_section",
+      "fieldtype": "Section Break",
+      "label": "Critical Bypass Patterns"
+    },
+    {
+      "fieldname": "critical_subject_patterns",
+      "fieldtype": "Small Text",
+      "label": "Critical Subject/Message Patterns",
+      "description": "One pattern per line. Matched case-insensitively against subject and message."
+    },
+    {
+      "fieldname": "critical_recipient_patterns",
+      "fieldtype": "Small Text",
+      "label": "Critical Recipient Patterns",
+      "description": "One pattern per line. Matched case-insensitively against recipients."
+    },
+    {
+      "fieldname": "developer_section",
+      "fieldtype": "Section Break",
+      "label": "Developer / Diagnostics"
+    },
+    {
+      "fieldname": "debug_mode",
+      "fieldtype": "Check",
+      "label": "Debug Mode",
+      "default": "0"
+    },
+    {
+      "fieldname": "last_rule_cache_clear",
+      "fieldtype": "Datetime",
+      "label": "Last Rule Cache Clear",
+      "read_only": 1
+    }
+  ],
+  "issingle": 1,
+  "links": [],
+  "modified": "2026-06-08 00:00:00.000000",
+  "module": "Frappe Email Flow",
+  "name": "Email Flow Settings",
+  "owner": "Administrator",
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1,
+      "submit": 0,
+      "cancel": 0,
+      "amend": 0
+    }
+  ],
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "states": []
+}

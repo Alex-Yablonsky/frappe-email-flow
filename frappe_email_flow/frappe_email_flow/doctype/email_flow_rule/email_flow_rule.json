@@ -1,0 +1,233 @@
+{
+  "actions": [],
+  "allow_rename": 1,
+  "autoname": "field:rule_name",
+  "creation": "2026-06-08 00:00:00.000000",
+  "doctype": "DocType",
+  "editable_grid": 1,
+  "engine": "InnoDB",
+  "field_order": [
+    "identity_section",
+    "rule_name",
+    "enabled",
+    "priority",
+    "description",
+    "scope_section",
+    "reference_doctype",
+    "reference_name_contains",
+    "email_account",
+    "sender_contains",
+    "recipient_contains",
+    "cc_contains",
+    "subject_contains",
+    "subject_regex",
+    "message_contains",
+    "has_attachment",
+    "min_attachment_size_kb",
+    "max_attachment_size_kb",
+    "action_section",
+    "action",
+    "fixed_delay_seconds",
+    "min_delay_seconds",
+    "max_delay_seconds",
+    "priority_override",
+    "stop_after_match",
+    "apply_only_if_not_already_delayed",
+    "audit_section",
+    "last_matched_on",
+    "match_count"
+  ],
+  "fields": [
+    {
+      "fieldname": "identity_section",
+      "fieldtype": "Section Break",
+      "label": "Identity"
+    },
+    {
+      "fieldname": "rule_name",
+      "fieldtype": "Data",
+      "label": "Rule Name",
+      "reqd": 1,
+      "unique": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "enabled",
+      "fieldtype": "Check",
+      "label": "Enabled",
+      "default": "1",
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "priority",
+      "fieldtype": "Int",
+      "label": "Priority",
+      "default": "100",
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "description",
+      "fieldtype": "Small Text",
+      "label": "Description"
+    },
+    {
+      "fieldname": "scope_section",
+      "fieldtype": "Section Break",
+      "label": "Scope Filters"
+    },
+    {
+      "fieldname": "reference_doctype",
+      "fieldtype": "Link",
+      "label": "Reference DocType",
+      "options": "DocType",
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "reference_name_contains",
+      "fieldtype": "Data",
+      "label": "Reference Name Contains"
+    },
+    {
+      "fieldname": "email_account",
+      "fieldtype": "Link",
+      "label": "Email Account",
+      "options": "Email Account"
+    },
+    {
+      "fieldname": "sender_contains",
+      "fieldtype": "Data",
+      "label": "Sender Contains"
+    },
+    {
+      "fieldname": "recipient_contains",
+      "fieldtype": "Data",
+      "label": "Recipient Contains"
+    },
+    {
+      "fieldname": "cc_contains",
+      "fieldtype": "Data",
+      "label": "CC Contains"
+    },
+    {
+      "fieldname": "subject_contains",
+      "fieldtype": "Data",
+      "label": "Subject Contains",
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "subject_regex",
+      "fieldtype": "Data",
+      "label": "Subject Regex"
+    },
+    {
+      "fieldname": "message_contains",
+      "fieldtype": "Data",
+      "label": "Message Contains"
+    },
+    {
+      "fieldname": "has_attachment",
+      "fieldtype": "Select",
+      "label": "Has Attachment",
+      "options": "Any\nYes\nNo",
+      "default": "Any"
+    },
+    {
+      "fieldname": "min_attachment_size_kb",
+      "fieldtype": "Int",
+      "label": "Min Attachment Size KB"
+    },
+    {
+      "fieldname": "max_attachment_size_kb",
+      "fieldtype": "Int",
+      "label": "Max Attachment Size KB"
+    },
+    {
+      "fieldname": "action_section",
+      "fieldtype": "Section Break",
+      "label": "Action"
+    },
+    {
+      "fieldname": "action",
+      "fieldtype": "Select",
+      "label": "Action",
+      "options": "No Delay\nFixed Delay\nRandom Delay Range",
+      "default": "No Delay",
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "fixed_delay_seconds",
+      "fieldtype": "Int",
+      "label": "Fixed Delay Seconds"
+    },
+    {
+      "fieldname": "min_delay_seconds",
+      "fieldtype": "Int",
+      "label": "Min Delay Seconds"
+    },
+    {
+      "fieldname": "max_delay_seconds",
+      "fieldtype": "Int",
+      "label": "Max Delay Seconds"
+    },
+    {
+      "fieldname": "priority_override",
+      "fieldtype": "Int",
+      "label": "Priority Override"
+    },
+    {
+      "fieldname": "stop_after_match",
+      "fieldtype": "Check",
+      "label": "Stop After Match",
+      "default": "1"
+    },
+    {
+      "fieldname": "apply_only_if_not_already_delayed",
+      "fieldtype": "Check",
+      "label": "Apply Only If Not Already Delayed",
+      "default": "1"
+    },
+    {
+      "fieldname": "audit_section",
+      "fieldtype": "Section Break",
+      "label": "Audit"
+    },
+    {
+      "fieldname": "last_matched_on",
+      "fieldtype": "Datetime",
+      "label": "Last Matched On",
+      "read_only": 1
+    },
+    {
+      "fieldname": "match_count",
+      "fieldtype": "Int",
+      "label": "Match Count",
+      "read_only": 1,
+      "default": "0"
+    }
+  ],
+  "index_web_pages_for_search": 1,
+  "links": [],
+  "modified": "2026-06-08 00:00:00.000000",
+  "module": "Frappe Email Flow",
+  "name": "Email Flow Rule",
+  "owner": "Administrator",
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1,
+      "email": 1,
+      "export": 1,
+      "print": 1,
+      "report": 1,
+      "share": 1
+    }
+  ],
+  "sort_field": "priority",
+  "sort_order": "ASC",
+  "states": [],
+  "title_field": "rule_name",
+  "track_changes": 1
+}

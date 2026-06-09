@@ -1,0 +1,195 @@
+{
+  "actions": [],
+  "allow_rename": 0,
+  "autoname": "hash",
+  "creation": "2026-06-08 00:00:00.000000",
+  "doctype": "DocType",
+  "editable_grid": 1,
+  "engine": "InnoDB",
+  "field_order": [
+    "links_section",
+    "email_queue",
+    "communication",
+    "reference_doctype",
+    "reference_name",
+    "rule_section",
+    "rule",
+    "rule_name_snapshot",
+    "matched",
+    "action",
+    "delay_seconds",
+    "timing_section",
+    "original_send_after",
+    "new_send_after",
+    "snapshots_section",
+    "subject_snapshot",
+    "recipients_snapshot",
+    "cc_snapshot",
+    "sender_snapshot",
+    "diagnostics_section",
+    "dry_run",
+    "error"
+  ],
+  "fields": [
+    {
+      "fieldname": "links_section",
+      "fieldtype": "Section Break",
+      "label": "Links"
+    },
+    {
+      "fieldname": "email_queue",
+      "fieldtype": "Link",
+      "label": "Email Queue",
+      "options": "Email Queue",
+      "read_only": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "communication",
+      "fieldtype": "Link",
+      "label": "Communication",
+      "options": "Communication",
+      "read_only": 1
+    },
+    {
+      "fieldname": "reference_doctype",
+      "fieldtype": "Data",
+      "label": "Reference DocType",
+      "read_only": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "reference_name",
+      "fieldtype": "Data",
+      "label": "Reference Name",
+      "read_only": 1
+    },
+    {
+      "fieldname": "rule_section",
+      "fieldtype": "Section Break",
+      "label": "Rule"
+    },
+    {
+      "fieldname": "rule",
+      "fieldtype": "Link",
+      "label": "Rule",
+      "options": "Email Flow Rule",
+      "read_only": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "rule_name_snapshot",
+      "fieldtype": "Data",
+      "label": "Rule Name Snapshot",
+      "read_only": 1
+    },
+    {
+      "fieldname": "matched",
+      "fieldtype": "Check",
+      "label": "Matched",
+      "read_only": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "action",
+      "fieldtype": "Data",
+      "label": "Action",
+      "read_only": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "delay_seconds",
+      "fieldtype": "Int",
+      "label": "Delay Seconds",
+      "read_only": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "timing_section",
+      "fieldtype": "Section Break",
+      "label": "Timing"
+    },
+    {
+      "fieldname": "original_send_after",
+      "fieldtype": "Datetime",
+      "label": "Original Send After",
+      "read_only": 1
+    },
+    {
+      "fieldname": "new_send_after",
+      "fieldtype": "Datetime",
+      "label": "New Send After",
+      "read_only": 1
+    },
+    {
+      "fieldname": "snapshots_section",
+      "fieldtype": "Section Break",
+      "label": "Snapshots"
+    },
+    {
+      "fieldname": "subject_snapshot",
+      "fieldtype": "Data",
+      "label": "Subject Snapshot",
+      "read_only": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "recipients_snapshot",
+      "fieldtype": "Small Text",
+      "label": "Recipients Snapshot",
+      "read_only": 1
+    },
+    {
+      "fieldname": "cc_snapshot",
+      "fieldtype": "Small Text",
+      "label": "CC Snapshot",
+      "read_only": 1
+    },
+    {
+      "fieldname": "sender_snapshot",
+      "fieldtype": "Data",
+      "label": "Sender Snapshot",
+      "read_only": 1
+    },
+    {
+      "fieldname": "diagnostics_section",
+      "fieldtype": "Section Break",
+      "label": "Diagnostics"
+    },
+    {
+      "fieldname": "dry_run",
+      "fieldtype": "Check",
+      "label": "Dry Run",
+      "read_only": 1
+    },
+    {
+      "fieldname": "error",
+      "fieldtype": "Long Text",
+      "label": "Error",
+      "read_only": 1
+    }
+  ],
+  "index_web_pages_for_search": 0,
+  "links": [],
+  "modified": "2026-06-08 00:00:00.000000",
+  "module": "Frappe Email Flow",
+  "name": "Email Flow Log",
+  "owner": "Administrator",
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": 1,
+      "write": 0,
+      "create": 0,
+      "delete": 1,
+      "export": 1,
+      "print": 1,
+      "report": 1,
+      "share": 1
+    }
+  ],
+  "sort_field": "creation",
+  "sort_order": "DESC",
+  "states": [],
+  "track_changes": 0
+}
